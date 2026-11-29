@@ -174,6 +174,10 @@ def build_note(hook):
     existing = list((root / NOTES_DIR).rglob(f"*_{sid[:8]}.md"))
     m = re.search(r"^base: ([0-9a-f]{40})$", existing[0].read_text(encoding="utf-8"), re.M) if existing else None
     base = m.group(1) if m else (base_ref(root)[1] or git(root, "rev-parse", "HEAD"))
+    # 一度付いた題名は使い続ける（会話の記録が作り直されて自動の題名が消えても、ファイル名を変えないため）
+    t = re.search(r'^title: (".*")$', existing[0].read_text(encoding="utf-8"), re.M) if existing else None
+    if t:
+        title = json.loads(t.group(1))
     genre = classify(title, turns, changed_files(root, base or "HEAD", f":(exclude){NOTES_DIR}"))
     summary_path = root / SUMMARY_DIR / f"{sid[:8]}.md"
     summary, summarized = read_summary(summary_path)
