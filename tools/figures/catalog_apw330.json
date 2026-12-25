@@ -1,0 +1,3805 @@
+{
+ "catalog": "APW 330／330防火窓 商品カタログ XAAAA-H26-072-2",
+ "symbols": {
+  "F": {
+   "prims": [
+    [
+     "text",
+     0.86,
+     0.83,
+     "F"
+    ]
+   ],
+   "desc": "FIX(はめ殺し)。右下にF",
+   "seen": "P76ほか"
+  },
+  "tate_a": {
+   "prims": [
+    [
+     "line",
+     0,
+     1,
+     1,
+     0,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     1,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "たてすべり出し(表の姿図の向き)。左下→右上の対角線全長と、右下→中央の半分の線。いずれも一点鎖線",
+   "seen": "P50,P51,P54,P55"
+  },
+  "tate_b": {
+   "prims": [
+    [
+     "line",
+     1,
+     1,
+     0,
+     0,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     0,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "たてすべり出し(tate_aの左右反転)。3連窓の左側障子",
+   "seen": "P50,P54"
+  },
+  "yoko": {
+   "prims": [
+    [
+     "line",
+     0,
+     1,
+     1,
+     0,
+     "dash"
+    ]
+   ],
+   "desc": "すべり出し。左下→右上の対角線1本(一点鎖線)",
+   "seen": "P58,P59,P64,P65,P68,P69,P72,P73"
+  },
+  "sotodaoshi": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "dash"
+    ],
+    [
+     "text",
+     0.5,
+     0.2,
+     "E"
+    ]
+   ],
+   "desc": "外倒し。上両角→下中央のV(一点鎖線)とE",
+   "seen": "P92"
+  },
+  "age": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "solid"
+    ],
+    [
+     "arrow",
+     0.5,
+     0.52,
+     "u"
+    ]
+   ],
+   "desc": "片上げ下げの下側障子。上両角→下中央のV(実線)と上向き矢印",
+   "seen": "P88,P89"
+  },
+  "hiki_r": {
+   "prims": [
+    [
+     "arrow",
+     0.72,
+     0.46,
+     "r"
+    ]
+   ],
+   "desc": "引違い障子(右向き矢印)",
+   "seen": "P96,P100,P104ほか"
+  },
+  "hiki_l": {
+   "prims": [
+    [
+     "arrow",
+     0.32,
+     0.52,
+     "l"
+    ]
+   ],
+   "desc": "引違い障子(左向き矢印)",
+   "seen": "P96,P100,P104ほか"
+  },
+  "hiki_lr": {
+   "prims": [
+    [
+     "arrow",
+     0.5,
+     0.45,
+     "lr"
+    ]
+   ],
+   "desc": "引違い4枚建の中央障子(左右矢印)",
+   "seen": "P100,P104,P112,P113,P136ほか"
+  },
+  "door_a": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "ドア・開き窓テラス(表の姿図の向き)。左両角→右中央(一点鎖線)。吊元は右",
+   "seen": "P124,P128,P132"
+  },
+  "door_b": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "door_aの左右反転(左勝手の凡例)。表の姿図では未使用",
+   "seen": "P124,P128,P132の凡例"
+  },
+  "door_vent_a": {
+   "prims": [
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     0.5,
+     "solid"
+    ],
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "通風ドア(上下2分割の上げ下げ障子入りドア)。扉全体に開き線、中央に横桟",
+   "seen": "P139"
+  },
+  "door_vent_b": {
+   "prims": [
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     0.5,
+     "solid"
+    ],
+    [
+     "poly",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "door_vent_aの左右反転(左勝手の凡例)。表の姿図では未使用",
+   "seen": "P139の凡例"
+  }
+ },
+ "rows": [
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W036",
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W060",
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 単窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 50,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "1870": 1170,
+          "2070": 1370,
+          "2270": 1370
+         }
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P50 段窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 51,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P51 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 51,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P51 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 51,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P51 単窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W036",
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W060",
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 単窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 54,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "1870": 1170,
+          "2070": 1370,
+          "2270": 1370
+         }
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P54 段窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 55,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P55 単窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 3連窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "970": 570,
+          "1170": 570,
+          "1370": 770
+         }
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 段窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 59,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P59 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 59,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P59 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 59,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P59 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 64,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P64 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 64,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P64 2連窓欄の姿図。凡例に左右勝手あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 64,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P64 3連窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 64,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P64 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 64,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "970": 570,
+          "1170": 570,
+          "1370": 770
+         }
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P64 段窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 65,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P65 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "高所用すべり出し窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 単窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "高所用すべり出し窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 69,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P69 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "高所用すべり出し窓（端部操作仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 72,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P72 単窓欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "高所用すべり出し窓（端部操作仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 73,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P73 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 76,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P76 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓",
+   "sub": "窓タイプ スクエアサイズ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 76,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P76 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 77,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P77 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 77,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P77 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 78,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P78 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "窓タイプ スクエアサイズ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 78,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P78 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 79,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P79 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 79,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P79 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 80,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P80 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 81,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P81 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 81,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P81 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 82,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P82 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 83,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P83 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "FIX窓 スリムフレーム",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 83,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P83 単窓欄の姿図(全面FIX)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "片上げ下げ窓",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": null,
+   "page": 88,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "v": [
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "F"
+         },
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "age"
+         }
+        ]
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "v": [
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "F"
+         },
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "age"
+         }
+        ]
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P88 2連窓119欄の姿図(片上げ下げ2つ)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "片上げ下げ窓",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "片上げ下げW060",
+   "page": 88,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "v": [
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "F"
+         },
+         {
+          "size": {
+           "fr": 1
+          },
+          "sym": "age"
+         }
+        ]
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P88 2連窓165欄の姿図(左FIX+右片上げ下げW060)。凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "片上げ下げ窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 88,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P88 単窓欄の姿図(上F・下片上げ下げ、上下ほぼ1:1)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "片上げ下げ窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 89,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P89 単窓欄の姿図(上F・下片上げ下げ、上下ほぼ1:1)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "排煙錠仕様",
+   "config": "2連窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 2連窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "SL-80対応品",
+   "config": "2連窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 2連窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "排煙錠仕様",
+   "config": "3連窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 3連窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "SL-80対応品",
+   "config": "3連窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "sotodaoshi"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 3連窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "外倒し窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "sym": "sotodaoshi"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 単窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "排煙錠仕様",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "sym": "sotodaoshi"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 単窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "外倒し窓",
+   "sub": "SL-80対応品",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 92,
+   "figs": [
+    {
+     "panes": {
+      "sym": "sotodaoshi"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P92 単窓欄の姿図(E付きV)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "引違い窓（W≦1,870サイズ）",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 96,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P96 2枚建欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330 防火窓",
+   "type": "引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 97,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P97 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "引違い窓（W>1,870サイズ）",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 100,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P100 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "引違い窓（W>1,870サイズ）",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建・4枚建",
+   "note": null,
+   "page": 100,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P100 2枚建・4枚建欄の2つの姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P104 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 4枚建",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P104 4枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P104 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 4枚建",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P104 4枚建欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4",
+   "note": null,
+   "page": 105,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P105 2枚建欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来",
+   "note": null,
+   "page": 105,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P105 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建・4枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建・4枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 330",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建・4枚建",
+   "note": null,
+   "page": 112,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P112 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建・4枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 4枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 4枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建・4枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 4枚建",
+   "note": null,
+   "page": 113,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P113 4枚建欄の姿図。278は通常の4枚建、347は中央に方立が入りシャッター2連(左から3枚目の矢印はシャッターに隠れて図に無い。P136の347を含む4枚建姿図により左右矢印とした)。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 114,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P114 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建・4枚建",
+   "note": null,
+   "page": 114,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P114 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建・4枚建",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 2枚建欄の姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 330/331 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建・4枚建",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 2枚建・4枚建欄の2つの姿図。シャッター付(窓本体のみ記述)"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 124,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P124 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 124,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P124 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 128,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P128 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 128,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P128 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "開き窓テラス（標準仕様）非常用進入口対応規格",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 128,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P128 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 331 防火窓",
+   "type": "開き窓テラス（標準仕様）非常用進入口対応規格",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 128,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P128 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 132,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P132 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 132,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P132 表の姿図(右勝手)。右側凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング 引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P136 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング 引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 4枚建",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P136 4枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング 引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P136 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 331",
+   "type": "ハイブリッドスライディング 引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 4枚建",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P136 4枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 411",
+   "type": "通風ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 139,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_vent_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P139 表の姿図(右勝手)。凡例に左右2種"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 411",
+   "type": "通風ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 139,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_vent_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P139 表の姿図(右勝手)。凡例に左右2種"
+  }
+ ]
+}

@@ -1,0 +1,4150 @@
+{
+ "catalog": "TW・TW防火戸 商品カタログ SN4100",
+ "symbols": {
+  "F": {
+   "prims": [
+    [
+     "text",
+     0.5,
+     0.5,
+     "FIX"
+    ]
+   ],
+   "desc": "FIX（はめ殺し）。TWは中央に「FIX」と表記",
+   "seen": "P224-227, P174, P175, P212, P218"
+  },
+  "tate_a": {
+   "prims": [
+    [
+     "line",
+     0,
+     0,
+     0.5,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     1,
+     1,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     0,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "縦すべり出し 左吊(L)・外観。左上角→右下角の対角線と、中央→左下角の線",
+   "seen": "P174,175,182,183 左吊(L)"
+  },
+  "tate_b": {
+   "prims": [
+    [
+     "line",
+     1,
+     0,
+     0.5,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     0,
+     1,
+     "dash"
+    ],
+    [
+     "line",
+     0.5,
+     0.5,
+     1,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "縦すべり出し 右吊(R)・外観。tate_aの左右反転",
+   "seen": "P174,175,182,183 右吊(R)／P174 TFTの左側"
+  },
+  "yoko": {
+   "prims": [
+    [
+     "line",
+     0,
+     1,
+     1,
+     0,
+     "dash"
+    ]
+   ],
+   "desc": "横すべり出し。左下角→右上角の対角線1本（下枠の黒丸は操作部の位置なので省略）",
+   "seen": "P188,189,190,196,197,206"
+  },
+  "age": {
+   "prims": [
+    [
+     "arrow",
+     0.5,
+     0.43,
+     "u"
+    ]
+   ],
+   "desc": "上げ下げ窓の下側（上向き矢印のみ。TWの図にはV字の線は無い）",
+   "seen": "P212, P218"
+  },
+  "hiki_r": {
+   "prims": [
+    [
+     "arrow",
+     0.65,
+     0.5,
+     "r"
+    ]
+   ],
+   "desc": "引違いの障子（右へ動く）",
+   "seen": "P75,91,101,103,105,106,135,137,139,141,165,166 凡例、P250・P260"
+  },
+  "hiki_l": {
+   "prims": [
+    [
+     "arrow",
+     0.35,
+     0.5,
+     "l"
+    ]
+   ],
+   "desc": "引違いの障子（左へ動く）",
+   "seen": "同上"
+  },
+  "hiki_lr": {
+   "prims": [
+    [
+     "arrow",
+     0.17,
+     0.5,
+     "l"
+    ],
+    [
+     "arrow",
+     0.83,
+     0.5,
+     "r"
+    ]
+   ],
+   "desc": "HKK中央の障子。左端寄りに左向き、右端寄りに右向きの矢印が1本ずつ",
+   "seen": "P250, P260 HKK"
+  },
+  "door_a": {
+   "prims": [
+    [
+     "line",
+     1,
+     0,
+     0,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "ドア・開き窓テラス 左吊(L)・外観。頂点は左辺の中央（吊元側）",
+   "seen": "P236,242,269,283 左吊(L)"
+  },
+  "door_b": {
+   "prims": [
+    [
+     "line",
+     0,
+     0,
+     1,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     1,
+     0.5,
+     0,
+     1,
+     "dash"
+    ]
+   ],
+   "desc": "ドア・開き窓テラス 右吊(R)・外観。door_aの左右反転",
+   "seen": "P236,242,269,283 右吊(R)"
+  },
+  "door_saifu_a": {
+   "prims": [
+    [
+     "line",
+     0,
+     0,
+     1,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     1,
+     0.5,
+     0,
+     1,
+     "dash"
+    ],
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     0.5,
+     "solid"
+    ],
+    [
+     "arrow",
+     0.48,
+     0.42,
+     "d"
+    ],
+    [
+     "arrow",
+     0.48,
+     0.58,
+     "u"
+    ]
+   ],
+   "desc": "採風勝手口ドアFS（ドア＋内蔵の上下スライド障子）。カタログの図の向き＝右吊（頂点が右辺中央）。中桟と下向き・上向きの矢印付き",
+   "seen": "P277 寸法特注範囲の姿図（P276表の姿図は格子のみで開き線なし）"
+  },
+  "door_saifu_b": {
+   "prims": [
+    [
+     "line",
+     1,
+     0,
+     0,
+     0.5,
+     "dash"
+    ],
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     1,
+     "dash"
+    ],
+    [
+     "line",
+     0,
+     0.5,
+     1,
+     0.5,
+     "solid"
+    ],
+    [
+     "arrow",
+     0.52,
+     0.42,
+     "d"
+    ],
+    [
+     "arrow",
+     0.52,
+     0.58,
+     "u"
+    ]
+   ],
+   "desc": "door_saifu_aの左右反転（左吊）。図はカタログに無く、P276の左吊元/右吊元の凡例にもとづく反転",
+   "seen": "P276 右吊元・左吊元の見方"
+  },
+  "hiki_l_hk": {
+   "prims": [
+    [
+     "arrow",
+     0.15,
+     0.5,
+     "l"
+    ]
+   ],
+   "desc": "HKの大きい障子（矢印は召し合わせ側に寄る）",
+   "seen": "P250・P260"
+  }
+ },
+ "rows": [
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 74,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P74 障子枚数欄 と P75「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 74,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P74 障子枚数欄 と P75「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 74,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "119",
+      "150",
+      "160",
+      "165",
+      "251"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P74 障子枚数欄 と P75「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 75,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "256"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "256",
+      "347"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P75 障子枚数欄 と P75「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 91,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P91 障子枚数欄 と P91「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 91,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P91 障子枚数欄 と P91「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓（フラットタイプ）",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 91,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "119",
+      "150",
+      "160",
+      "165",
+      "251",
+      "256"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251",
+      "256"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P91 障子枚数欄 と P91「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 100,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P100 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 100,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P100 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 100,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P100 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 101,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P101 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 101,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P101 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 101,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251",
+      "256"
+     ],
+     "label": "2枚建",
+     "sheets": 2
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251",
+      "256",
+      "347"
+     ],
+     "label": "4枚建",
+     "sheets": 4
+    }
+   ],
+   "view": "不明",
+   "evidence": "P101 障子枚数欄 と P101「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P102 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P102 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P102 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P103 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P103 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P103 障子枚数欄 と P103「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P104 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P104 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 104,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P104 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 105,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P105 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 105,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P105 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 105,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P105 障子枚数欄 と P105「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 106,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P106 障子枚数欄 と P106「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 106,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P106 障子枚数欄 と P106「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "単体引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 106,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P106 障子枚数欄 と P106「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 134,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P134 障子枚数欄 と P135「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 134,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P134 障子枚数欄 と P135「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 134,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P134 障子枚数欄 と P135「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 135,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "256"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251",
+      "256",
+      "347"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P135 障子枚数欄 と P135「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P136 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P136 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 136,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P136 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 137,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P137 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 137,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P137 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 137,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P137 障子枚数欄 と P137「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 138,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P138 障子枚数欄 と P139「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 138,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "160",
+      "243"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "243"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P138 障子枚数欄 と P139「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 138,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P138 障子枚数欄 と P139「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 139,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "256"
+     ],
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": [
+      "251",
+      "256"
+     ],
+     "label": "4枚建",
+     "sheets": 4,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P139 障子枚数欄 と P139「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 140,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P140 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 140,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P140 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 140,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P140 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 141,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P141 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 141,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P141 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "シャッター付引違い窓",
+   "sub": "大壁和室用障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 141,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2,
+     "shutter": true
+    }
+   ],
+   "view": "不明",
+   "evidence": "P141 障子枚数欄 と P141「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "面格子付引違い窓",
+   "sub": "縦格子・ヒシクロス格子・井桁格子・目隠し可動ルーバー",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 164,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P164 障子枚数欄 と P165「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "面格子付引違い窓",
+   "sub": "高強度縦格子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 165,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P165 障子枚数欄 と P165「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "面格子付引違い窓",
+   "sub": "縦格子・ヒシクロス格子・井桁格子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 166,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P166 障子枚数欄 と P166「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "T",
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 174,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P174 T欄の姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "TF",
+   "variant": "在来（半外付型）",
+   "note": "縦すべり部W036",
+   "page": 174,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P174 TF欄の姿図 左右2種（左吊(L)を採用）、縦すべり部W036"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "TF",
+   "variant": "在来（半外付型）",
+   "note": "縦すべり部W060",
+   "page": 174,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P174 TF欄の姿図 左右2種（左吊(L)を採用）、縦すべり部W060"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "TFT",
+   "variant": "在来（半外付型）",
+   "note": "縦すべり部W036",
+   "page": 174,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P174 TFT欄の姿図、縦すべり部W036"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "T",
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 175,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P175 T欄の姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "TF",
+   "variant": "在来（半外付型）",
+   "note": "縦すべり部W036",
+   "page": 175,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P175 TF欄の姿図 左右2種（左吊(L)を採用）、縦すべり部W036"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "縦すべり出し窓（グレモン）",
+   "sub": null,
+   "config": "TF",
+   "variant": "在来（半外付型）",
+   "note": "縦すべり部W060",
+   "page": 175,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P175 TF欄の姿図 左右2種（左吊(L)を採用）、縦すべり部W060"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "縦すべり出し窓（オペレーター）",
+   "sub": null,
+   "config": "T",
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 182,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P182 T欄の姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "縦すべり出し窓（オペレーター）",
+   "sub": null,
+   "config": "T",
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 183,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P183 T欄の姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "横すべり出し窓（グレモン）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 188,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P188 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "横すべり出し窓（グレモン）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 189,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P189 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "横すべり出し窓（グレモン）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 190,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P190 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "横すべり出し窓（オペレーター）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 196,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P196 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "横すべり出し窓（オペレーター）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 197,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P197 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "高所用横すべり出し窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 206,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P206 姿図 (L)(R)2種は操作部の位置だけの違いで開き線は同じ"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "高所用横すべり出し窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 206,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P206 姿図 (L)(R)2種は操作部の位置だけの違いで開き線は同じ"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "上げ下げ窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 212,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P212 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "上げ下げ窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 212,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P212 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "面格子付上げ下げ窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 218,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P218 姿図（格子の種類は省略）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "面格子付上げ下げ窓",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 218,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "age"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P218 姿図（格子の種類は省略）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "マド",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 224,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P224 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 225,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P225 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 225,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P225 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 225,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P225 姿図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "マド",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 225,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P225 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "マド",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 226,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P226 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 227,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P227 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 227,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P227 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "テラス",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 227,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P227 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "FIX窓（内押縁タイプ）",
+   "sub": "マド",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 227,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "内観",
+   "evidence": "P227 姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（フリクションアームタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 236,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P236 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（フリクションアームタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 236,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P236 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（フリクションアームタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 236,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P236 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（ドアクローザタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 242,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P242 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（ドアクローザタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 242,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P242 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "開き窓テラス（ドアクローザタイプ）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 242,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P242 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓（フラットタイプ）",
+   "sub": "HK障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 248,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_l_hk"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P248 障子枚数欄=2、P250 寸法特注範囲のHK姿図（幅比1:2、矢印→←）、P244 バリエーション平面図。L/R左右2種のうち描かれている向き"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓（フラットタイプ）",
+   "sub": "HKK障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 248,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3枚建",
+     "sheets": 3
+    }
+   ],
+   "view": "不明",
+   "evidence": "P248 障子枚数欄=3、P250 寸法特注範囲のHKK姿図（幅比1:2:1、矢印→←→←）、P244 バリエーション平面図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓",
+   "sub": "HK障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 258,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_l_hk"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P258 障子枚数欄=2、P260 寸法特注範囲のHK姿図（幅比1:2、矢印→←）、P254 バリエーション平面図。L/R左右2種のうち描かれている向き"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓",
+   "sub": "HK把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 258,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_l_hk"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P258 障子枚数欄=2、P260 寸法特注範囲のHK姿図（幅比1:2、矢印→←）、P254 バリエーション平面図。L/R左右2種のうち描かれている向き"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓",
+   "sub": "HKK障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 259,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3枚建",
+     "sheets": 3
+    }
+   ],
+   "view": "不明",
+   "evidence": "P259 障子枚数欄=3、P260 寸法特注範囲のHKK姿図（幅比1:2:1、矢印→←→←）、P254 バリエーション平面図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "引違い窓",
+   "sub": "HKK把手障子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 259,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3枚建",
+     "sheets": 3
+    }
+   ],
+   "view": "不明",
+   "evidence": "P259 障子枚数欄=3、P260 寸法特注範囲のHKK姿図（幅比1:2:1、矢印→←→←）、P254 バリエーション平面図"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "テラスドア",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 269,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P269 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "テラスドア",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 269,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P269 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "テラスドア",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 269,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P269 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "採風勝手口ドアFS（フラットスライド）",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 276,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_saifu_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P277 寸法特注範囲の姿図（P276の姿図は格子のみで開き線なし。L/R左右2種のうち描かれている右吊）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス",
+   "note": null,
+   "page": 283,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P283 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": null,
+   "variant": "204 テラス単純段差",
+   "note": null,
+   "page": 283,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P283 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 283,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P283 姿図 左右2種（左吊(L)を採用）"
+  },
+  {
+   "cat": "通常",
+   "series": "TW",
+   "type": "面格子付引違い窓",
+   "sub": "横格子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 164,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P164 障子枚数欄 と P165「障子枚数欄の表示について」凡例図"
+  },
+  {
+   "cat": "防火",
+   "series": "TW防火戸",
+   "type": "面格子付引違い窓",
+   "sub": "横格子",
+   "config": null,
+   "variant": "在来（半外付型）",
+   "note": null,
+   "page": 166,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "sheets": 2
+    }
+   ],
+   "view": "不明",
+   "evidence": "P166 障子枚数欄 と P166「障子枚数欄の表示について」凡例図"
+  }
+ ]
+}

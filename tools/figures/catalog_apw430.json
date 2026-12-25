@@ -1,0 +1,3033 @@
+{
+ "catalog": "APW 430／430防火窓 商品カタログ XAAAA-H26-074-2",
+ "symbols": {
+  "F": {
+   "prims": [
+    [
+     "text",
+     0.87,
+     0.87,
+     "F"
+    ]
+   ],
+   "desc": "FIX（はめ殺し）。Fは右下",
+   "seen": "P80〜83、P52・58・62・68・86の連窓・段窓、P114・115"
+  },
+  "F_l": {
+   "prims": [
+    [
+     "text",
+     0.12,
+     0.9,
+     "F"
+    ]
+   ],
+   "desc": "FIX（はめ殺し）。Fが左下に描かれたもの（開き窓テラス・テラスドアの連窓）。意味はFと同じ",
+   "seen": "P118・P122 2連窓・3連窓欄"
+  },
+  "tate_a": {
+   "prims": [
+    [
+     "line",
+     0,
+     1,
+     1,
+     0,
+     "dash"
+    ],
+    [
+     "line",
+     1,
+     1,
+     0.5,
+     0.5,
+     "dash"
+    ]
+   ],
+   "desc": "たてすべり出し（表の姿図の向き。外観右勝手。左下→右上の対角線＋中央→右下）",
+   "seen": "P52・53・58 単窓欄"
+  },
+  "tate_b": {
+   "prims": [
+    [
+     "line",
+     1,
+     1,
+     0,
+     0,
+     "dash"
+    ],
+    [
+     "line",
+     0,
+     1,
+     0.5,
+     0.5,
+     "dash"
+    ]
+   ],
+   "desc": "たてすべり出し（tate_aの左右反転。左勝手）",
+   "seen": "P52・58 3連窓欄の左障子、右下枠の凡例"
+  },
+  "yoko": {
+   "prims": [
+    [
+     "line",
+     0,
+     1,
+     1,
+     0,
+     "dash"
+    ]
+   ],
+   "desc": "すべり出し／高所用すべり出し（左下→右上の対角線1本。左右の別なし）",
+   "seen": "P62・63・68・72・76"
+  },
+  "two_a": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "dash"
+    ],
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "ツーアクション（内倒し＋内開き。表の姿図の向き＝外観、横向きの頂点が右）",
+   "seen": "P86 単窓欄"
+  },
+  "two_b": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "dash"
+    ],
+    [
+     "poly",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "ツーアクション（two_aの左右反転。横向きの頂点が左）",
+   "seen": "P86 3連窓欄の左障子"
+  },
+  "hiki_r": {
+   "prims": [
+    [
+     "arrow",
+     0.7,
+     0.45,
+     "r"
+    ]
+   ],
+   "desc": "引違い・片引きの障子（右へ動く）",
+   "seen": "P90・94・95・102・103・114・115"
+  },
+  "hiki_l": {
+   "prims": [
+    [
+     "arrow",
+     0.4,
+     0.52,
+     "l"
+    ]
+   ],
+   "desc": "引違いの障子（左へ動く）",
+   "seen": "P90・94・95・102・103"
+  },
+  "hiki_lr": {
+   "prims": [
+    [
+     "arrow",
+     0.5,
+     0.42,
+     "lr"
+    ]
+   ],
+   "desc": "4枚建の中央2枚の障子（左右両方向）",
+   "seen": "P90・94・95・102・103 4枚建欄"
+  },
+  "door_a": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.5
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "ドア・開き窓（表の姿図の向き。頂点＝吊元が右）",
+   "seen": "P118・122・126"
+  },
+  "door_b": {
+   "prims": [
+    [
+     "poly",
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "dash"
+    ]
+   ],
+   "desc": "ドア・開き窓（door_aの左右反転。頂点＝吊元が左）",
+   "seen": "P118・122 3連窓欄の左ドア"
+  }
+ },
+ "rows": [
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 2連窓欄の姿図（左FIX・右障子W036）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 2連窓欄の姿図（左FIX・右障子W060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W036",
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W060",
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 52,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "1870": 1170,
+          "2070": 1370,
+          "2270": 1370
+         }
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P52 段窓欄の姿図（上が障子・下FIX）、障子Hは表左の表記"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430 防火窓",
+   "type": "たてすべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 53,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P53 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 2連窓欄の姿図（左FIX・右障子W036）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 2連窓欄の姿図（左FIX・右障子W060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W036",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓・ウインドキャッチ",
+   "variant": null,
+   "note": "障子W060",
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "3連窓"
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "tate_b"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "ウインドキャッチ"
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 3連窓欄の姿図と、同じ頁の勝手の凡例（3連窓／ウインドキャッチ連窓。ウインドキャッチは左右の障子の向きが逆）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "sym": "tate_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 単窓欄の姿図。036用と046〜074用の2図は縦横比だけの違いで開き方は同じ"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "たてすべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 58,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "1870": 1170,
+          "2070": 1370,
+          "2270": 1370
+         }
+        },
+        "sym": "tate_a"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P58 段窓欄の姿図（上が障子・下FIX）、障子Hは表左の表記。036用と046〜074用の2図は縦横比だけの違いで開き方は同じ"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 62,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P62 2連窓欄の姿図（左FIX・右障子W036）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 62,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P62 2連窓欄の姿図（左FIX・右障子W060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 62,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P62 3連窓欄の姿図（両端障子W036・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 62,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P62 単窓欄の姿図。全幅共通の1図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 62,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "970": 570,
+          "1170": 570,
+          "1370": 770
+         }
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P62 段窓欄の姿図（上が障子・下FIX）、障子Hは表左の表記"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430 防火窓",
+   "type": "すべり出し窓（グレモンハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 63,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P63 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 2連窓欄の姿図（左FIX・右障子W036）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 2連窓欄の姿図（左FIX・右障子W060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "yoko"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 3連窓欄の姿図（両端障子W036・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "すべり出し窓（オペレーターハンドル仕様）",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 68,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "mmByH": {
+          "970": 570,
+          "1170": 570,
+          "1370": 770
+         }
+        },
+        "sym": "yoko"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P68 段窓欄の姿図（上が障子・下FIX）、障子Hは表左の表記"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "高所用すべり出し窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 72,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P72 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "高所用すべり出し窓（端部操作仕様）",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 76,
+   "figs": [
+    {
+     "panes": {
+      "sym": "yoko"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P76 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "FIX窓",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 80,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P80 窓タイプ欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 81,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P81 テラスタイプ欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "FIX窓",
+   "sub": "窓タイプ スクエアサイズ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 81,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P81 窓タイプ スクエアサイズ欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 81,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P81 テラスタイプ欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430 防火窓",
+   "type": "FIX窓",
+   "sub": "窓タイプ",
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 82,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P82 窓タイプ欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430 防火窓",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 83,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P83 テラスタイプ欄の姿図"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430 防火窓",
+   "type": "FIX窓",
+   "sub": "テラスタイプ",
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 83,
+   "figs": [
+    {
+     "panes": {
+      "sym": "F"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P83 テラスタイプ欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "two_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 2連窓欄の姿図（左FIX・右障子W036）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "two_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 2連窓欄の姿図（左FIX・右障子W060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W036",
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "two_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 405
+        },
+        "sym": "two_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 3連窓欄の姿図（両端障子W036・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "障子W060",
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "two_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "two_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 3連窓欄の姿図（両端障子W060・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "sym": "two_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "ツーアクション窓",
+   "sub": null,
+   "config": "段窓",
+   "variant": null,
+   "note": null,
+   "page": 86,
+   "figs": [
+    {
+     "panes": {
+      "v": [
+       {
+        "size": {
+         "fr": 0.66
+        },
+        "sym": "two_a"
+       },
+       {
+        "size": {
+         "fr": 0.34
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P86 段窓欄の姿図を実測（上障子0.66:下FIX0.34）。表の表記は1170=障子H07、1370=障子H13だが、後者は総高さと同じ1370になり成立しないため寸法は使わず図の比率を採用"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 90,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P90 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "4枚建",
+   "note": null,
+   "page": 90,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P90 4枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "北海道規格 2枚建",
+   "note": null,
+   "page": 94,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P94 2枚建欄の姿図。在来の表は北海道・本州規格で共用（サッシHの( )内が本州）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "北海道規格 4枚建",
+   "note": null,
+   "page": 94,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P94 4枚建欄の姿図。在来の表は北海道・本州規格で共用（サッシHの( )内が本州）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "本州規格 2枚建",
+   "note": null,
+   "page": 94,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P94 2枚建欄の姿図。在来の表は北海道・本州規格で共用（サッシHの( )内が本州）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "本州規格 4枚建",
+   "note": null,
+   "page": 94,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P94 4枚建欄の姿図。在来の表は北海道・本州規格で共用（サッシHの( )内が本州）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "本州規格 2×4 2枚建",
+   "note": null,
+   "page": 95,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P95 2枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "本州規格 2×4 4枚建",
+   "note": null,
+   "page": 95,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P95 4枚建欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建・4枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建・4枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建・4枚建",
+   "note": null,
+   "page": 102,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P102 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "2×4 2枚建・4枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違いテラス戸",
+   "sub": null,
+   "config": null,
+   "variant": "在来 2枚建・4枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null,
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 2枚建欄の姿図（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "防火",
+   "series": "APW 430/431 防火窓",
+   "type": "シャッター付引違い窓",
+   "sub": null,
+   "config": null,
+   "variant": "2枚建・4枚建",
+   "note": null,
+   "page": 103,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "2枚建",
+     "shutter": true
+    },
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_lr"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_l"
+       }
+      ]
+     },
+     "widths": null,
+     "label": "4枚建",
+     "shutter": true
+    }
+   ],
+   "view": "外観",
+   "evidence": "P103 上下2段の姿図（上=2枚建、下=4枚建）（上部にシャッターボックス、左上にスラットの切欠き表現）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "大開口スライディング",
+   "sub": "均等タイプ",
+   "config": null,
+   "variant": "北海道規格",
+   "note": null,
+   "page": 114,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P114 均等タイプ欄の姿図。寸法は障子部=FIX部（820/820〜1410/1410）。左右勝手選択可の凡例あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "大開口スライディング",
+   "sub": "偏芯タイプ",
+   "config": null,
+   "variant": "北海道規格",
+   "note": null,
+   "page": 114,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P114 偏芯タイプ欄の姿図。寸法は障子部850/FIX部1700、867/1733＝1:2。左右勝手選択可の凡例あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "大開口スライディング",
+   "sub": "均等タイプ",
+   "config": null,
+   "variant": "本州規格",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 均等タイプ欄の姿図。寸法は障子部=FIX部（820/820〜1410/1410）。左右勝手選択可の凡例あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "大開口スライディング",
+   "sub": "偏芯タイプ",
+   "config": null,
+   "variant": "本州規格",
+   "note": null,
+   "page": 115,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "hiki_r"
+       },
+       {
+        "size": {
+         "fr": 2
+        },
+        "sym": "F"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P115 偏芯タイプ欄の姿図。寸法は障子部850/FIX部1700、867/1733＝1:2。左右勝手選択可の凡例あり"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "ドアW060",
+   "page": 118,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P118 2連窓欄の姿図（左FIX・右ドアW060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "2連窓",
+   "variant": null,
+   "note": "ドアW087",
+   "page": 118,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 915
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P118 2連窓欄の姿図（左FIX・右ドアW087）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "3連窓",
+   "variant": null,
+   "note": "ドアW060",
+   "page": 118,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P118 3連窓欄の姿図（両端ドアW060・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "開き窓テラス",
+   "sub": null,
+   "config": "単窓",
+   "variant": null,
+   "note": null,
+   "page": 118,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P118 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "2連窓",
+   "variant": "2×4",
+   "note": "ドアW060",
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 2連窓欄の姿図（左FIX・右ドアW060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "2連窓",
+   "variant": "在来",
+   "note": "ドアW060",
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 2連窓欄の姿図（左FIX・右ドアW060）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "2連窓",
+   "variant": "在来",
+   "note": "ドアW087",
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 915
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 2連窓欄の姿図（左FIX・右ドアW087）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "3連窓",
+   "variant": "2×4",
+   "note": "ドアW060",
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 3連窓欄の姿図（両端ドアW060・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "3連窓",
+   "variant": "在来",
+   "note": "ドアW060",
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "h": [
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_b"
+       },
+       {
+        "size": {
+         "fr": 1
+        },
+        "sym": "F_l"
+       },
+       {
+        "size": {
+         "mm": 640
+        },
+        "sym": "door_a"
+       }
+      ]
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 3連窓欄の姿図（両端ドアW060・中央FIX）"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "2×4",
+   "note": null,
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "テラスドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "在来",
+   "note": null,
+   "page": 122,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P122 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "北海道規格 在来",
+   "note": null,
+   "page": 126,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P126 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "本州規格 2×4",
+   "note": null,
+   "page": 126,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P126 単窓欄の姿図"
+  },
+  {
+   "cat": "一般",
+   "series": "APW 430",
+   "type": "勝手口ドア",
+   "sub": null,
+   "config": "単窓",
+   "variant": "本州規格 在来",
+   "note": null,
+   "page": 126,
+   "figs": [
+    {
+     "panes": {
+      "sym": "door_a"
+     },
+     "widths": null,
+     "label": null
+    }
+   ],
+   "view": "外観",
+   "evidence": "P126 単窓欄の姿図"
+  }
+ ]
+}
