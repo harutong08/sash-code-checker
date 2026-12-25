@@ -169,7 +169,9 @@ def main():
         bpath = os.path.join(HERE, 'baseline.json')
         base = json.load(open(bpath, encoding='utf-8')) if os.path.exists(bpath) else {}
         if a.update_baseline and not failed:
-            json.dump(diffs, open(bpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+            # --only のときは、照合していないカタログの記録を残す
+            kept = {k: v for k, v in base.items() if a.only and not k.startswith(a.only + ':')}
+            json.dump({**kept, **diffs}, open(bpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
         lines += ['## カタログとデータの差分（確認済みのOCRノイズを除く）', '']
         n = 0
         for k, v in diffs.items():
