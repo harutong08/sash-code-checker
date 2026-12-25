@@ -328,7 +328,14 @@ textarea#batchInput:focus-visible{outline:2px solid var(--ink);outline-offset:1p
 .card .diagram{flex:0 0 auto;width:76px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;}
 .update-bar{display:block;width:100%;margin:0 0 12px;padding:10px 12px;border:1px solid var(--normal);border-radius:8px;
   background:var(--normal-bg);color:var(--normal);font:600 13px var(--sans);cursor:pointer;}
-.update-bar[hidden]{display:none;}
+.update-bar{position:sticky;top:8px;z-index:20;box-shadow:0 2px 8px rgba(0,0,0,.12);}
+.update-bar[hidden],.update-news[hidden]{display:none;}
+.update-news{margin:0 0 16px;padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--normal);border-radius:8px;background:var(--surface);font-size:13px;line-height:1.6;}
+.update-news b{display:block;}
+.update-news ul,.update-log ul{margin:4px 0 8px;padding-left:1.3em;}
+.update-news button{padding:6px 16px;border:1px solid var(--normal);border-radius:8px;background:var(--normal-bg);color:var(--normal);font:600 13px var(--sans);cursor:pointer;}
+.update-log{margin-top:8px;}
+.update-log summary{cursor:pointer;font-weight:600;}
 .card .diagram .fig{margin:0;text-align:center;line-height:1;}
 .card .diagram figcaption{font-size:9px;color:var(--ink-soft);margin-top:3px;white-space:nowrap;}
 .card .info{flex:1;min-width:0;}
@@ -412,6 +419,7 @@ footer.legend b{color:var(--ink);}
 <div class="wrap">
 
   <button type="button" id="updateBar" class="update-bar" onclick="location.reload()" hidden>新しい版があります。タップして更新</button>
+  <section id="updateNews" class="update-news" aria-label="更新のお知らせ" hidden></section>
   <header class="top">
     <h1>サッシ呼称チェッカー</h1>
     <p class="lead">メーカーを選び、呼称（例：16520）を入力すると、通常・防火それぞれの規格に存在するかどうかと、対応する窓種・実寸・掲載頁を表示します。</p>
@@ -454,7 +462,7 @@ footer.legend b{color:var(--ink);}
       <label for="codeInput">サッシ呼称</label>
       <div class="inputrow">
         <input id="codeInput" type="text" inputmode="text" autocomplete="off"
-               placeholder="例：F16520 / 16520" autofocus>
+               placeholder="例：F16520 / 16520">
       </div>
       <p class="hint" id="prefixHint">対応済みの接頭辞：<code>F</code>＝FIX窓／<code>S</code>＝すべり出し窓／<code>T</code>＝たてすべり出し窓／<code>TF</code>＝たてすべり出し窓の段窓／<code>TR</code>＝たてすべり出し窓の2連窓・3連窓／<code>TFT</code>＝たてすべり出し窓の3連窓／<code>SF</code>＝すべり出し窓の段窓／<code>SR</code>＝すべり出し窓の2連窓・3連窓／<code>SFS</code>＝すべり出し窓の3連窓／<code>AW</code>＝引違い窓（該当窓種のみに絞り込みます）。未対応の接頭辞は無視され、数字部分のみで全窓種を横断検索します。呼称は <code>幅呼称＋高さ呼称</code>（例：165 + 20）で構成されます。</p>
 
@@ -520,6 +528,7 @@ footer.legend b{color:var(--ink);}
     <b>結果カードの図について：</b> 各カタログの規格サイズ表などにある姿図と同じ開き方・障子の並びを、呼称の縦横比で描いています。F＝FIX、E＝外倒し、白抜き矢印＝障子が動く向き、鎖線＝開き方の記号、上の帯＝シャッター。左右勝手が選べる窓種は、カタログの表にある側だけを載せています（反対勝手はカタログの該当ページで確認してください）。把手や格子は省略しています。<br>
     <b>呼称の読み方：</b> <span id="footerNote">例）16520 → 幅呼称165（サッシW実寸 1,690mm）＋高さ呼称20（サッシH実寸 約2,030〜2,070mm、窓種により異なる）。ガラス欄「◎」は標準設定、「〇」「▽」「△」「●」「▲」はカタログ内の特記（重量障子・非常用進入口対応など）を伴う設定です。</span><br>
       <span id="footerSource">出典：YKK AP「APW 430／430防火窓」「APW 330／330防火窓」商品カタログ（掲載頁は各カタログ内表記）。</span>
+    <details class="update-log"><summary>更新履歴</summary><div id="updateLog"></div></details>
   </footer>
 
 </div>
@@ -1615,7 +1624,45 @@ function renderBatch(){
 
 renderCurrent();
 
-// 開いたままの画面が古くなっていないか、公開中のファイルの更新日時と比べる（起動時と、画面に戻ってきたとき）
+// 更新のお知らせ。更新したら先頭に1件足す（idは1つ増やす）。
+// 前回見たidより新しいものを、次に開いたときに一番上へ出す。全件はページ下部の「更新履歴」に載る
+const UPDATES = [
+  {id:1, date:"2026年12月25日", items:[
+    "開き方の図を、カタログの姿図どおりに描き直しました",
+    "LIXIL TWを新しいカタログ（2026年10月発行）に切り替えました。掲載頁とリンクも新しい頁になっています",
+    "TWに呼称を追加しました（FIX窓、採風勝手口ドアFSの防火戸、HKK把手障子、面格子付引違い窓の横格子など）",
+    "TW シャッター付引違い窓（P.135）の高さの誤りを直しました",
+    "更新したときに、このお知らせが出るようになりました"
+  ]}
+];
+const UPDATE_SEEN_KEY = "sashCheckerSeenUpdate";
+function updateListHtml(list){
+  return list.map(function(u){
+    return `<b>${u.date}の更新</b><ul>` + u.items.map(function(t){ return `<li>${t}</li>`; }).join("") + `</ul>`;
+  }).join("");
+}
+function closeUpdateNews(){
+  document.getElementById("updateNews").hidden = true;
+  try { localStorage.setItem(UPDATE_SEEN_KEY, String(UPDATES[0].id)); } catch(e){}
+}
+(function(){
+  document.getElementById("updateLog").innerHTML = updateListHtml(UPDATES);
+  let seen = 0;
+  try { seen = Number(localStorage.getItem(UPDATE_SEEN_KEY)) || 0; }
+  catch(e){ seen = UPDATES[0].id; } // 記録できない環境では毎回出てしまうので出さない
+  const news = UPDATES.filter(function(u){ return u.id > seen; });
+  if(!news.length){
+    // お知らせがあるときは、画面が下に動いて隠れないように自動フォーカスしない
+    document.getElementById("codeInput").focus();
+    return;
+  }
+  const box = document.getElementById("updateNews");
+  box.innerHTML = updateListHtml(news) + `<button type="button" onclick="closeUpdateNews()">閉じる</button>`;
+  box.hidden = false;
+})();
+
+// 開いたままの画面が古くなっていないか、公開中のファイルの更新日時と比べる
+// （起動時、画面に戻ってきたとき、表示中は5分ごと）
 function checkForUpdate(){
   if(location.protocol !== "https:" && location.hostname !== "localhost") return;
   fetch(location.pathname, {method:"HEAD", cache:"no-store"}).then(function(r){
@@ -1626,6 +1673,7 @@ function checkForUpdate(){
 }
 document.addEventListener("visibilitychange", function(){ if(!document.hidden) checkForUpdate(); });
 window.addEventListener("load", checkForUpdate);
+setInterval(function(){ if(!document.hidden) checkForUpdate(); }, 5 * 60 * 1000);
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function(){
