@@ -326,6 +326,9 @@ textarea#batchInput:focus-visible{outline:2px solid var(--ink);outline-offset:1p
 .card.cat-normal{border-left-color:var(--normal);}
 .card.cat-bouka{border-left-color:var(--bouka);}
 .card .diagram{flex:0 0 auto;width:76px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;}
+.update-bar{display:block;width:100%;margin:0 0 12px;padding:10px 12px;border:1px solid var(--normal);border-radius:8px;
+  background:var(--normal-bg);color:var(--normal);font:600 13px var(--sans);cursor:pointer;}
+.update-bar[hidden]{display:none;}
 .card .diagram .fig{margin:0;text-align:center;line-height:1;}
 .card .diagram figcaption{font-size:9px;color:var(--ink-soft);margin-top:3px;white-space:nowrap;}
 .card .info{flex:1;min-width:0;}
@@ -408,6 +411,7 @@ footer.legend b{color:var(--ink);}
 <body>
 <div class="wrap">
 
+  <button type="button" id="updateBar" class="update-bar" onclick="location.reload()" hidden>新しい版があります。タップして更新</button>
   <header class="top">
     <h1>サッシ呼称チェッカー</h1>
     <p class="lead">メーカーを選び、呼称（例：16520）を入力すると、通常・防火それぞれの規格に存在するかどうかと、対応する窓種・実寸・掲載頁を表示します。</p>
@@ -1610,6 +1614,18 @@ function renderBatch(){
 }
 
 renderCurrent();
+
+// 開いたままの画面が古くなっていないか、公開中のファイルの更新日時と比べる（起動時と、画面に戻ってきたとき）
+function checkForUpdate(){
+  if(location.protocol !== "https:" && location.hostname !== "localhost") return;
+  fetch(location.pathname, {method:"HEAD", cache:"no-store"}).then(function(r){
+    const latest = Date.parse(r.headers.get("last-modified") || "");
+    const mine = Date.parse(document.lastModified);
+    if(r.ok && latest && mine && latest > mine + 1000) document.getElementById("updateBar").hidden = false;
+  }).catch(function(){});
+}
+document.addEventListener("visibilitychange", function(){ if(!document.hidden) checkForUpdate(); });
+window.addEventListener("load", checkForUpdate);
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function(){
