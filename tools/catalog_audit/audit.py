@@ -22,13 +22,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 WORK = tempfile.mkdtemp(prefix='catalog_audit_')
 
-# 現在リンクしているカタログ（index.html の YKK_CATALOG_CODES / SN3600 と揃えること）
+# 現在リンクしているカタログ（index.html の YKK_CATALOG_CODES / LIXIL_TW_CATALOG_CODE と揃えること）
 CATALOGS = {
     'APW430': dict(maker='ykk', code='XAAAA-H26-074-2', id='13483900000', pages=range(48, 132),
                    kw='APW 430', match=r'APW\s*430.*商品カタログ'),
     'APW330': dict(maker='ykk', code='XAAAA-H26-072-2', id='13483890000', pages=range(46, 142),
                    kw='APW 330', match=r'APW\s*330.*商品カタログ'),
-    'TW': dict(maker='lixil', code='SN3600', id='18080870000', pages=range(60, 300),
+    'TW': dict(maker='lixil', code='SN4100', id='18625280000', pages=range(60, 300),
                kw='TW防火戸', match=r'(ＴＷ|TW).*(ＴＷ|TW)\s*防火戸\s*商品カタログ'),
 }
 YKK = 'https://webcatalog.ykkap.co.jp/iportal'
@@ -49,9 +49,10 @@ def curl(url, out=None, cookie=None, save_cookie=None, follow=True):
 def sessions():
     ykk = os.path.join(WORK, 'ykk.txt'); lx = os.path.join(WORK, 'lixil.txt')
     curl(f'{YKK}/CatalogDetail.do?catalogid=13483890000&volumeid=YKKAPDC1&designID=pro', out=os.devnull, save_cookie=ykk)
-    # LIXILは openCatalogAuth を通すとAPIが使えるセッションになる（designIDはoldinter）
-    curl('https://webcatalog.lixil.co.jp/cgi-bin/openCatalogAuth.cgi?c=SN3600&p=102', out=os.devnull, save_cookie=lx)
-    return {'ykk': (YKK, 'YKKAPDC1', 'pro', ykk), 'lixil': (LIXIL, 'LXL13001', 'oldinter', lx)}
+    # LIXILは openCatalogAuth を通すとAPIが使えるセッションになる。designIDは現行版がnewinter、
+    # 旧版になるとoldinter側へ移る（oldinterで検索すると新版が出てこないので必ずnewinterを使う）
+    curl(f'https://webcatalog.lixil.co.jp/cgi-bin/openCatalogAuth.cgi?c={CATALOGS["TW"]["code"]}&p=102', out=os.devnull, save_cookie=lx)
+    return {'ykk': (YKK, 'YKKAPDC1', 'pro', ykk), 'lixil': (LIXIL, 'LXL13001', 'newinter', lx)}
 
 
 def specs(block):
@@ -75,12 +76,13 @@ def check_new_editions(S):
         if c['id'] not in cats:
             found.append(f'- **{key}**: 現在リンクしているカタログ（{c["code"]}）が検索結果に出てこない。'
                          '公開終了・差し替えの可能性あり')
-            continue
-        cur_add = cats[c['id']][3]
+        # リンク中のカタログが検索から外れていても、同じ名前のものは候補として挙げる
+        cur = cats.get(c['id'], ('', '', '不明', ''))
+        cur_add = cur[3]
         for cid, (code, name, ym, add) in cats.items():
             if cid != c['id'] and re.search(c['match'], name) and '業務用' not in name and add > cur_add:
                 found.append(f'- **{key}**: 新しい版らしきカタログあり → {name}（{code}、{ym}発行、{add}登録）'
-                             f'　現在: {c["code"]}（{cats[c["id"]][2]}）')
+                             f'　現在: {c["code"]}（{cur[2]}）')
     return found
 
 
@@ -90,7 +92,8 @@ def page_urls(S, key):
     out = {}
     for p in re.findall(r'<page>.*?</page>', xml, re.S):
         n = re.search(r'<number>([^<]*)</number>', p).group(1)
-        m = re.findall(r'<hd[^>]*>(https://[^<]*)</hd>', p)
+        # 高解像度（hd）がないカタログもある（SN4100など）。その場合は標準画像（orig）を使う
+        m = re.findall(r'<hd[^>]*>(https://[^<]*)</hd>', p) or re.findall(r'<orig[^>]*>(https://[^<]*)</orig>', p)
         if m: out[n] = m[0].replace('&amp;', '&')
     if not out: raise RuntimeError(f'{key}: ページ一覧を取得できない（API仕様変更の可能性）')
     return out
